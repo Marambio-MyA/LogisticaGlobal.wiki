@@ -30,9 +30,9 @@ La coordinación del equipo se realizó mediante Jira, donde se asignaron y docu
 
 # Tecnologías de aplicación
 
-Frontend será desarrollado en **React** para construir la interfaz de usuario, como experiencia interactiva para técnicos y supervisores que gestionarán los incidentes. Su estructura basada en componentes facilita la ejecución de pruebas unitarias.
+Frontend será desarrollado en **React** para construir la interfaz de usuario, como experiencia interactiva para técnicos y supervisores que gestionará la creación y manipulación de incidentes. Su estructura basada en componentes facilita la ejecución de pruebas unitarias.
 
-Backend se basa en **NodeJS**, con el framework **Express**, encargado de manejar endpoints que se relacionan con usuarios, incidentes, robots, etc. Procesando solicitudes en formato JSON y JWT para autenticar y proteger las rutas privadas del sistema. En el cifrado de contraseñas se utilizará bcrypt, que se encargará de proteger la información de los usuarios. Cada endpoint puede probarse mediante herramientas como Postman.
+Backend se basa en **NodeJS**, con el framework **Express**, encargado de manejar endpoints que se relacionan con los incidentes. Procesando solicitudes en formato JSON y JWT para autenticar y proteger las rutas privadas del sistema. En el cifrado de contraseñas se utilizará bcrypt, que se encargará de proteger la información de los usuarios. Cada endpoint puede probarse mediante herramientas como Postman.
 
 La información del sistema se almacena en una base de datos relacional **PostgreSQL**, conectada mediante el ORM Sequelize, que facilita el modelado de datos y la ejecución de operaciones CRUD. Sequelize permite validar datos automáticamente, lo que contribuye a detectar errores en pruebas de integración.
 
