@@ -49,7 +49,7 @@ Para hacer pruebas automatizadas en el sistema, se utiliza **Puppeteer**, una he
 ![observar incidente](https://github.com/Marambio-MyA/LogisticaGlobal/blob/feature/add-readme/docs/observar%20incidente.png)
 
 ### Borrar incidente
-![borrar incidente](https://github.com/Marambio-MyA/LogisticaGlobal/blob/feature/add-readme/docs/borrar%20incidente.png)
+![borrar incidente](https://github.com/Marambio-MyA/LogisticaGlobal/blob/feature/add-readme/docs/borrar_incidente.png)
 
 
 # Estrategia de Pruebas
