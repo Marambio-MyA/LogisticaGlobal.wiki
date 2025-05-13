@@ -70,3 +70,7 @@ Para las pruebas en frontend se usara utilizara Puppeteer para pruebas automatiz
 - Creación de un nuevo incidente a través del formulario.
 - Visualización del listado de incidentes tras autenticación.
 - Eliminación de un incidente desde la interfaz 
+
+
+# Supuestos
+Se asume que, al momento de crear un incidente, ya existen usuarios registrados en la base de datos con sus respectivos roles (como técnicos o supervisores), y que los robots también han sido previamente ingresados en el sistema. Al registrar un nuevo incidente, se puedan asociar directamente los robots involucrados ya existentes en la base de datos.
