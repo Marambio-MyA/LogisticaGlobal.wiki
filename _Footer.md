@@ -1,5 +1,5 @@
 # Resumen del Proyecto
-Este proyecto busca desarrollar una aplicación para optimizar la gestión de incidentes de robot en almacenes automatizados para LogisticaGlobal. Actualmente tienen un proceso manual ineficiente y proceso a errores lo que dificulta el seguimiento y generación de reportes
+Cada supervisor debe registrar y reportar los incidentes que sufren los robots encargados de mover y organizar productos en almacenes automatizados. Actualmente, este proceso se realiza de forma manual. Los jefes de turno completan formularios físicos, luego transcriben los datos a Word y los envían como PDF al supervisor. Este revisa, clasifica, asigna técnicos y genera reportes en Excel. Sin embargo, este método se ha vuelto ineficiente, propenso a errores.
 
 ### Objetivo:
 
