@@ -35,16 +35,15 @@ Para hacer pruebas automatizadas en el sistema, se utiliza **Puppeteer**, una he
 # Evidencia del Trabajo Realizado
 
 ### Modelo de Base de datos Relacional
- ![](https://github.com/Marambio-MyA/LogisticaGlobal/blob/feature/add-readme/docs/modelo.png)
-
+ ![Modelo base de datos](https://github.com/Marambio-MyA/LogisticaGlobal/blob/feature/add-readme/docs/modelo.png)
 
 ### Crear incidente
-![](https://github.com/Marambio-MyA/LogisticaGlobal/blob/feature/add-readme/docs/crear%20incidente.png)
+![Crear incidente](https://github.com/Marambio-MyA/LogisticaGlobal/blob/feature/add-readme/docs/crear%20incidente.png)
 ### Observar incidente
-![](https://github.com/Marambio-MyA/LogisticaGlobal/blob/feature/add-readme/docs/observar%20incidente.png)
+![observar incidente](https://github.com/Marambio-MyA/LogisticaGlobal/blob/feature/add-readme/docs/observar%20incidente.png)
 
 ### Borrar incidente
-![](https://github.com/Marambio-MyA/LogisticaGlobal/blob/feature/add-readme/docs/Borrar%20incidente.png)
+![borrar incidente](https://github.com/Marambio-MyA/LogisticaGlobal/blob/feature/add-readme/docs/Borrar%20incidente.png)
 
 
 # Estrategia de Pruebas
