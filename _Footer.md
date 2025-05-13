@@ -1,3 +1,9 @@
+# Roles
+
+**Pablo Marambio**: Jefe de equipo y Scrum Master
+**Franco Reinoso**: Backend Developer
+**Daniel Villarroel**: Full Stack Developer
+
 # Resumen del Proyecto
 Cada supervisor debe registrar y reportar los incidentes que sufren los robots encargados de mover y organizar productos en almacenes automatizados. Actualmente, este proceso se realiza de forma manual. Los jefes de turno completan formularios físicos, luego transcriben los datos a Word y los envían como PDF al supervisor. Este revisa, clasifica, asigna técnicos y genera reportes en Excel. Sin embargo, este método se ha vuelto ineficiente, propenso a errores.
 
