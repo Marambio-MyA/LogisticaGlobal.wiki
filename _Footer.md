@@ -46,7 +46,6 @@ Para hacer pruebas automatizadas en el sistema, se utiliza **Puppeteer**, una he
 ### Borrar incidente
 ![](https://github.com/Marambio-MyA/LogisticaGlobal/blob/feature/add-readme/docs/Borrar%20incidente.png)
 
-## Ejecución de autenticación de usuario
 
 # Estrategia de Pruebas
 
@@ -64,3 +63,10 @@ Se realizaron pruebas manuales con endpoints de incidentes, utilizando **Postman
 - `DELETE /api/incidentes/{id}` borrar incidente 
 
 - `GET /api/incidentes/{id}/robots` obtener incidente y robots involucrados en el incidente
+
+
+Para las pruebas en frontend se usara utilizara Puppeteer para pruebas automatizadas del flujo completo, simulando el comportamiento real del usuario en el navegador.
+- Ingreso al sistema mediante login con usuario y contraseña válidos.
+- Creación de un nuevo incidente a través del formulario.
+- Visualización del listado de incidentes tras autenticación.
+- Eliminación de un incidente desde la interfaz 
