@@ -47,27 +47,8 @@ Para hacer pruebas automatizadas en el sistema, se utiliza **Puppeteer**, una he
 
 # Estrategia de Pruebas
 
-Se realizaron pruebas manuales con endpoints de usuarios, robots, incidentes e incidentes-robots, utilizando **Postman**  
+Se realizaron pruebas manuales con endpoints de incidentes, utilizando **Postman**  
 
-- `POST /api/usuarios` registrar usuario
-
-- `GET /api/usuarios` obtener lista de usuarios
-
-- `GET /api/usuarios/{id}` obtener usuario por ID
-
-- `PUT /api/usuarios/{id}` actualizar usuario
-
-- `DELETE /api/usuarios/{id}` eliminar usuario 
-
-- `POST /api/robots` crear robot
-
-- `GET /api/robots` obtener lista de robots
-
-- `GET /api/robots/{id}` obtener robot por ID
-
-- `PUT /api/robots/{id}` actualizar robot
-
-- `DELETE /api/robots/{id}` eliminar robot
 
 - `POST /api/incidentes crear` incidente
 
@@ -80,13 +61,3 @@ Se realizaron pruebas manuales con endpoints de usuarios, robots, incidentes e i
 - `DELETE /api/incidentes/{id}` borrar incidente 
 
 - `GET /api/incidentes/{id}/robots` obtener incidente y robots involucrados en el incidente
-
-- `POST /api/incidente-robot` crear incidente-robot
-
-- `GET /api/incidente-robot` obtener lista de incidentes-robot
-
-- `GET /api/incidente-robot/{id}` obtener incidentes-robot por ID
-
-- `PUT /api/incidente-robot/{id}` actualizar incidente-robot
-
-- `DELETE /api/incidente-robot/{id}` borrar incidentes-robot
