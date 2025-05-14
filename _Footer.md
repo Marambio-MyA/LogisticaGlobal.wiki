@@ -20,6 +20,18 @@ Crear una plataforma digital que permita registrar, gestionar y reportar inciden
 - Búsqueda avanzada, filtros y generación automática de reportes mensuales/anuales.
 - Gestión de usuarios por roles.
 
+### Requisitos funcionales
+- **RF01**: El sistema debe permitir registrar un incidente con fecha, hora, ubicación, tipo de fallo y descripción.
+- **RF02**: Debe permitir asociar uno o más robots a un incidente.
+- **RF03**: Cada incidente debe comenzar en estado “Creado”.
+- **RF07**: Se debe poder consultar incidentes por filtro
+
+### Requisitos no Funcionales: 
+- **RNF02**: Seguridad Los datos deben estar cifrados. Acceso solo con credenciales.
+- **RNF05**: Rendimiento aceptable para cargar listas de incidentes (<2s).
+
+
+
 # Trabajo Realizado
 
 Durante esta fase, el equipo se enfocó en establecer las bases técnicas del sistema, como la creación de la estructura del backend y la autenticación de usuarios. Se trabajó bajo el modelo de ramificación de GitFlow que ayudó a una integración más controlada de nuevas funciones.
