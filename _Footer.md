@@ -1,3 +1,6 @@
+# [Link video presentación](https://drive.google.com/file/d/1iy_QP09-2hzqgdrMAzGQ36MIU37k8vSJ/view?usp=sharing)
+# [Link presentación pdf](https://drive.google.com/file/d/1CrqG-6fW6Ejcn4pP-OrIYoqqbq0gBrHM/view?usp=share_link)
+
 # Roles
 
 - #### **Pablo Marambio**: Jefe de equipo y Product Owner
