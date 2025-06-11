@@ -1,5 +1,8 @@
-# [Link video presentación](https://drive.google.com/file/d/1iy_QP09-2hzqgdrMAzGQ36MIU37k8vSJ/view?usp=sharing)
-# [Link presentación pdf](https://drive.google.com/file/d/1CrqG-6fW6Ejcn4pP-OrIYoqqbq0gBrHM/view?usp=share_link)
+# [Link video presentación entrega 1](https://drive.google.com/file/d/1iy_QP09-2hzqgdrMAzGQ36MIU37k8vSJ/view?usp=sharing)
+# [Link presentación pdf entrega 1](https://drive.google.com/file/d/1CrqG-6fW6Ejcn4pP-OrIYoqqbq0gBrHM/view?usp=share_link)
+
+# [Link video presentación entrega 2](https://drive.google.com/file/d/1mR7ad11QxKtMNgblzlNysuddthmfOjuQ/view?usp=sharing)
+# [Link presentación pdf entrega 2](https://drive.google.com/file/d/1kG3u0EhmZ0U8huNcVz7L97yHKtB9bbag/view?usp=share_link)
 
 # Roles
 
