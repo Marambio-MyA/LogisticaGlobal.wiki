@@ -88,11 +88,13 @@ Se realizaron pruebas manuales con endpoints de incidentes, utilizando **Postman
 - `DELETE /api/incidentes/{id}` borrar incidente 
 
 
-Para las pruebas en frontend se usara utilizara Puppeteer para pruebas automatizadas del flujo completo, simulando el comportamiento real del usuario en el navegador.
-- Ingreso al sistema mediante login con usuario y contraseña válidos.
-- Creación de un nuevo incidente a través del formulario.
-- Visualización del listado de incidentes tras autenticación.
-- Eliminación de un incidente desde la interfaz 
+Se automatizó el flujo completo de pruebas end-to-end utilizando Puppeteer, abarcando los siguientes casos de uso clave:
+- Múltiples casos de pruebas Inicio de sesión del sistema.
+- Creación de incidentes mediante el formulario de frontend.
+- Visualización de los incidentes.
+- Edición y actualización de los incidentes.
+- Eliminación de Incidentes.
+- Flujo de ejecución del CRUD de usuarios.
 
 # Jenkins
 
@@ -106,4 +108,6 @@ Jenkins se instaló en una instancia EC2 de AWS, usando una Elastic IP para acce
 
 
 # Supuestos
-Se asume que, al momento de crear un incidente, ya existen usuarios registrados en la base de datos con sus respectivos roles (como técnicos o supervisores), y que los robots también han sido previamente ingresados en el sistema. Al registrar un nuevo incidente, se puedan asociar directamente los robots involucrados ya existentes en la base de datos.
+Se asume que, al momento de crear un incidente, ya existen usuarios registrados en la base de datos con sus respectivos roles (como técnicos o supervisores), y que los robots también han sido previamente ingresados en el sistema. Al registrar un nuevo incidente, se puedan asociar directamente los robots involucrados ya existentes en la base de datos. 
+
+⚠️ Advertencia: Si estos supuestos no se cumplen, las pruebas automatizadas fallarán, ya que dependen de estos datos para simular correctamente los flujos del sistema.
