@@ -43,6 +43,11 @@ Se desarrolló un modelo de base de datos para usarlo en PostgreSQL, definiendo 
 
 La coordinación del equipo se realizó mediante Jira, donde se asignaron y documentaron tareas según las prioridades establecidas. La comunicación y seguimiento de avances se mantuvo a través de Slack, que también se integró con Git para notificar automáticamente los cambios de código, y Discord como canal adicional de comunicación directa entre desarrolladores.
 
+Se aplico el CRUD para la gestión de usuarios y robots directamente desde el frontend.
+
+Se integro Jenkins como herramienta de CI/CD para facilitar la ejecución automatizada de pruebas y despliegues. También se desarrollaron pruebas de flujo con Puppeteer desde el Frontend, que simulan la interacción real del usuario en el navegador en las pagina de incidentes para crear, visualiza, editar y eliminar incidentes y ademas los CRUD de usuarios.
+
+
 # Tecnologías de aplicación
 
 Frontend será desarrollado en **React** para construir la interfaz de usuario, como experiencia interactiva para técnicos y supervisores que gestionará la creación y manipulación de incidentes. Su estructura basada en componentes facilita la ejecución de pruebas unitarias.
