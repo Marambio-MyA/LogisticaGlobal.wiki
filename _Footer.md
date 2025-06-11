@@ -47,7 +47,7 @@ Se aplico el CRUD para la gestión de usuarios y robots directamente desde el fr
 
 Se integro Jenkins como herramienta de CI/CD para facilitar la ejecución automatizada de pruebas y despliegues. También se desarrollaron pruebas de flujo con Puppeteer desde el Frontend, que simulan la interacción real del usuario en el navegador en las pagina de incidentes para crear, visualiza, editar y eliminar incidentes y ademas los CRUD de usuarios.
 
-Para el despliegue de la aplicación se utilizó Railway, configurando entornos separados para producción, testing y desarrollo.  Permitiendo el uso de ambientes aislados que no afecten directamente al ambiente principal y facilitar el trabajo del pipeline de Jenkins
+Para el despliegue de la aplicación se utilizó Railway, configurando entornos separados para producción y testing.  Permitiendo el uso de ambientes aislados que no afecten directamente al ambiente principal y facilitar el trabajo del pipeline de Jenkins
 
 # Tecnologías de aplicación
 
