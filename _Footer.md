@@ -89,6 +89,16 @@ Para las pruebas en frontend se usara utilizara Puppeteer para pruebas automatiz
 - Visualización del listado de incidentes tras autenticación.
 - Eliminación de un incidente desde la interfaz 
 
+# Jenkins
+
+Jenkins es una herramienta de automatización open-source que facilita la integración y el despliegue continuo. En nuestro proyecto, lo usamos para automatizar la construcción, pruebas y despliegue de la aplicación.
+
+El pipeline implementado realiza los siguientes pasos: obtiene el código desde GitHub, verifica que Node.js esté disponible, instala dependencias del frontend y de pruebas, compila el frontend con variables de entorno para pruebas, levanta un servidor estático temporal, ejecuta pruebas automatizadas con Puppeteer y finalmente reporta resultados.
+
+Entre sus principales ventajas destacan la automatización de tareas repetitivas, consistencia en builds y tests, integración con GitHub mediante webhooks y notificación mediante Slack de resultados.
+
+Jenkins se instaló en una instancia EC2 de AWS, usando una Elastic IP para acceso público. Se configuraron reglas de seguridad y variables de entorno seguras. Inicialmente se usó Ngrok para pruebas locales, migrando luego a una configuración más estable con Elastic IP.
+
 
 # Supuestos
 Se asume que, al momento de crear un incidente, ya existen usuarios registrados en la base de datos con sus respectivos roles (como técnicos o supervisores), y que los robots también han sido previamente ingresados en el sistema. Al registrar un nuevo incidente, se puedan asociar directamente los robots involucrados ya existentes en la base de datos.
