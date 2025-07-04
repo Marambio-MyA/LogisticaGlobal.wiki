@@ -4,6 +4,9 @@
 # [Link video presentación entrega 2](https://drive.google.com/file/d/1mR7ad11QxKtMNgblzlNysuddthmfOjuQ/view?usp=sharing)
 # [Link presentación pdf entrega 2](https://drive.google.com/file/d/1kG3u0EhmZ0U8huNcVz7L97yHKtB9bbag/view?usp=share_link)
 
+- [Entrega 3](#entrega-3)
+
+
 # Roles
 
 - #### **Pablo Marambio**: Jefe de equipo y Product Owner
@@ -115,3 +118,11 @@ Jenkins se instaló en una instancia EC2 de AWS, usando una Elastic IP para acce
 Se asume que, al momento de crear un incidente, ya existen usuarios registrados en la base de datos con sus respectivos roles (como técnicos o supervisores), y que los robots también han sido previamente ingresados en el sistema. Al registrar un nuevo incidente, se puedan asociar directamente los robots involucrados ya existentes en la base de datos. 
 
 ⚠️ Advertencia: Si estos supuestos no se cumplen, las pruebas automatizadas fallarán, ya que dependen de estos datos para simular correctamente los flujos del sistema.
+
+# Entrega 3
+
+En esta última entrega, el equipo se centró en la implementación de Selenium para la automatización de pruebas en el frontend. Durante la entrega 2, se desarrollaron casos de prueba utilizando Puppeteer, una herramienta similar que también permite la interacción automatizada con la interfaz de usuario. La transición de Puppeteer a Selenium se realizó sin dificultades, facilitada además por el uso del Selenium IDE, que simplificó la creación y mantenimiento de los tests.
+
+Paralelamente, se avanzó en el desarrollo de requisitos funcionales pendientes, tales como la segmentación de vistas según los roles de usuario, la generación automática de reportes y la visualización detallada de incidentes asociados a cada robot.
+
+Adicionalmente, se integró un nuevo flujo de trabajo para la integración continua mediante GitHub Actions, en reemplazo de la configuración previa basada en Jenkins, optimizando así el proceso de automatización en el ciclo de desarrollo.
