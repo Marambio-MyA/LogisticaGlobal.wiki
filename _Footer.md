@@ -126,3 +126,5 @@ En esta última entrega, el equipo se centró en la implementación de Selenium 
 Paralelamente, se avanzó en el desarrollo de requisitos funcionales pendientes, tales como la segmentación de vistas según los roles de usuario, la generación automática de reportes y la visualización detallada de incidentes asociados a cada robot.
 
 Adicionalmente, se integró un nuevo flujo de trabajo para la integración continua mediante GitHub Actions, en reemplazo de la configuración previa basada en Jenkins, optimizando así el proceso de automatización en el ciclo de desarrollo.
+
+Dificultades en esta entrega: Para el correcto uso de la aplicación tendrá que ser levantado en forma local, se nos acabó el cupo gratuito de la aplicación usada para levantar el proyecto en la nube. También tuvimos dificultades para ajustar de forma correcta la ejecución de los test en el flujo de GitHub Actions, queda como deuda técnica que estos se ejecuten de forma automática. 
